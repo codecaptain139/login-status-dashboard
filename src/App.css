@@ -1,0 +1,48 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container{
+  border: 2px solid black;
+  width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+h1{
+  margin-bottom: 15px;
+}
+
+p{
+  margin-bottom: 20px;
+}
+
+.login-btn,
+.logout-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.login-btn{
+  background-color: green;
+}
+
+.logout-btn{
+  background-color: red;
+}
+
+.success{
+  color: green;
+}
+
+.info{
+  color: #555;
+}
